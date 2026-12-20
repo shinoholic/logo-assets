@@ -47,7 +47,7 @@ A static, categorized collection of **685 logo PNGs**. Each file is in a categor
 Fetch a file directly from GitHub Raw. For example:
 
 ```text
-https://raw.githubusercontent.com/itsfizys/logo-assets/main/software/stripe.png
+https://raw.githubusercontent.com/shinoholic/logo-assets/main/software/stripe.png
 ```
 
 Use [`index.json`](./index.json) for category counts and the complete catalog. Each entry provides its name, category, filename, repository path, and direct raw URL. In code, combine the `base_url` value with an item's `path`.
